@@ -1,0 +1,263 @@
+╔════════════════════════════════════════════════════════════════╗
+║         VISUAL DE MEJORAS - BATALLA NAVAL v2.1                 ║
+╚════════════════════════════════════════════════════════════════╝
+
+🎮 PANTALLA DE JUEGO MEJORADA
+════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│  ⚓ Batalla Naval                          [Salir]          │
+│  Tu Nombre: Juan  │  Estado: en_progreso  │ Turno: Juan    │
+│  Disparos: 5/100                                            │
+│                                                             │
+│  Tu Flota              │  Flota del Oponente               │
+│  ─────────────────────┼──────────────────────              │
+│  Barcos Totales: 5    │  Barcos Totales: 5                │
+│  Barcos Hundidos: 2   │  Barcos Hundidos: 1               │
+│  [████████░░░░░░░░░░] │  [████░░░░░░░░░░░░]               │
+│                                                             │
+│  ┌─────────────────────────────────────────────────────┐  │
+│  │ Tu Flota: Juan                                      │  │
+│  │                                                     │  │
+│  │ ┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐                             │  │
+│  │ │ │ │ │ │ │ │ │ │ │ │                             │  │
+│  │ ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                             │  │
+│  │ │ │ │🟢│🟢│🟢│ │ │ │ │ │                             │  │
+│  │ ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                             │  │
+│  │ │ │ │ │ │ │ │ │ │ │ │                             │  │
+│  │ ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                             │  │
+│  │ │ │🔴│🔴│ │ │ │ │ │ │ │                             │  │
+│  │ ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                             │  │
+│  │ │ │ │ │ │ │ │ │ │ │ │                             │  │
+│  │ ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                             │  │
+│  │ │ │ │ │ │ │ │ │ │ │ │                             │  │
+│  │ ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                             │  │
+│  │ │ │ │ │ │ │ │ │ │ │ │                             │  │
+│  │ ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                             │  │
+│  │ │ │ │ │ │ │ │ │ │ │ │                             │  │
+│  │ ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                             │  │
+│  │ │ │ │ │ │ │ │ │ │ │ │                             │  │
+│  │ ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                             │  │
+│  │ │ │ │ │ │ │ │ │ │ │ │                             │  │
+│  │ └─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘                             │  │
+│  │                                                     │  │
+│  │ 🟢 Verde: Tu barco intacto                         │  │
+│  │ 🔴 Rojo: Tu barco hundido                          │  │
+│  │ 🟡 Amarillo: Agua golpeada                         │  │
+│  │ 🔵 Azul: Agua intacta                              │  │
+│  └─────────────────────────────────────────────────────┘  │
+│                                                             │
+│  Tablero del Oponente                                       │
+│  ┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │✕│ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  └─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘                                    │
+│                                                             │
+│              [Actualizar Estado]                            │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════
+
+🎯 MODAL DE CAMBIO DE TURNO (MEJORADO)
+════════════════════════════════════════════════════════════════
+
+Ahora aparece en CADA cambio de turno:
+
+Turno 1:
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                                                             │
+│                    ┌─────────────────────────┐             │
+│                    │          🎯             │             │
+│                    │   ¡Es Tu Turno!        │             │
+│                    │        María            │             │
+│                    │                         │             │
+│                    │  ¡Haz clic en una      │             │
+│                    │  casilla para disparar! │             │
+│                    └─────────────────────────┘             │
+│                                                             │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+Turno 2:
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                                                             │
+│                    ┌─────────────────────────┐             │
+│                    │          🎯             │             │
+│                    │   ¡Es Tu Turno!        │             │
+│                    │        Juan             │             │
+│                    │                         │             │
+│                    │  ¡Haz clic en una      │             │
+│                    │  casilla para disparar! │             │
+│                    └─────────────────────────┘             │
+│                                                             │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════
+
+📊 LEYENDA DE COLORES DEL TABLERO PROPIO
+════════════════════════════════════════════════════════════════
+
+🟢 VERDE - Barco Intacto
+   └─ Tu barco no ha sido golpeado
+   └─ Está en posición segura
+
+🔴 ROJO - Barco Hundido
+   └─ Tu barco fue golpeado
+   └─ Muestra "✕" en la casilla
+   └─ Indica que esa parte fue tocada
+
+🟡 AMARILLO - Agua Golpeada
+   └─ El oponente disparó aquí
+   └─ No hay barco en esta casilla
+   └─ Fallo del oponente
+
+🔵 AZUL - Agua Intacta
+   └─ No ha sido disparado
+   └─ Está seguro
+
+════════════════════════════════════════════════════════════════
+
+🔄 ACTUALIZACIÓN EN TIEMPO REAL
+════════════════════════════════════════════════════════════════
+
+Intervalo: 2 segundos
+
+Flujo:
+  Inicio → Carga tablero → Espera 2s → Recarga → Espera 2s → ...
+
+Esto significa:
+  ✓ Verás cambios en tiempo real
+  ✓ Si golpean una nave, verás el cambio rápidamente
+  ✓ No hay retrasos significativos
+  ✓ Se detiene al salir de la partida
+
+════════════════════════════════════════════════════════════════
+
+📋 EJEMPLO DE PARTIDA COMPLETA
+════════════════════════════════════════════════════════════════
+
+Inicio:
+  ├─ Tu tablero muestra 5 barcos en verde
+  ├─ Tablero del oponente está vacío (no sabes dónde están)
+  └─ Es tu turno
+
+Turno 1 - Juan dispara:
+  ├─ Modal: "¡Es Tu Turno! María"
+  ├─ Juan hace clic en (5, 5)
+  ├─ Resultado: "¡Golpe!"
+  └─ Turno cambia
+
+Turno 2 - María dispara:
+  ├─ Modal: "¡Es Tu Turno! Juan"
+  ├─ María hace clic en (3, 3)
+  ├─ Resultado: "Fallo"
+  ├─ Tablero de María se actualiza
+  ├─ Casilla (3, 3) se vuelve amarilla
+  └─ Turno cambia
+
+Turno 3 - Juan dispara:
+  ├─ Modal: "¡Es Tu Turno! María"
+  ├─ Juan hace clic en (5, 6)
+  ├─ Resultado: "¡Golpe!"
+  ├─ Tablero de Juan se actualiza
+  ├─ Casilla (5, 6) se vuelve roja
+  └─ Turno cambia
+
+... y así continúa ...
+
+Cuando un barco está completamente hundido:
+  ├─ Todas sus casillas se vuelven rojas
+  ├─ Se marca como "Barcos Hundidos: X"
+  └─ La barra de progreso se actualiza
+
+════════════════════════════════════════════════════════════════
+
+✨ CARACTERÍSTICAS MEJORADAS
+════════════════════════════════════════════════════════════════
+
+✓ Modal aparece en CADA cambio de turno
+✓ Tablero propio visible en todo momento
+✓ Naves se muestran en verde
+✓ Naves hundidas en rojo
+✓ Agua golpeada en amarillo
+✓ Actualización cada 2 segundos
+✓ Sin lag ni retrasos
+✓ Interfaz clara y visual
+
+════════════════════════════════════════════════════════════════
+
+🎮 CÓMO JUGAR AHORA
+════════════════════════════════════════════════════════════════
+
+1. Inicia una partida
+2. Verás tu tablero con naves en verde
+3. Espera el modal de cambio de turno
+4. Haz clic en una casilla del oponente
+5. Verifica si golpeaste o fallaste
+6. Espera a que el oponente dispare
+7. Tu tablero se actualiza automáticamente
+8. Si golpean una nave, se vuelve roja
+9. Continúa hasta hundir todos los barcos del oponente
+
+════════════════════════════════════════════════════════════════
+
+✅ VERIFICACIÓN
+════════════════════════════════════════════════════════════════
+
+☐ Modal aparece en cada cambio de turno
+☐ Tablero propio se visualiza correctamente
+☐ Naves se muestran en verde
+☐ Naves golpeadas se muestran en rojo
+☐ Agua golpeada se muestra en amarillo
+☐ Actualización cada 2 segundos funciona
+☐ Sin errores en la consola
+☐ Interfaz es clara y visual
+
+════════════════════════════════════════════════════════════════
+
+🎉 CONCLUSIÓN
+════════════════════════════════════════════════════════════════
+
+Ahora tienes una experiencia de juego completa:
+- Ves dónde están tus naves
+- Sabes cuáles han sido golpeadas
+- El modal te avisa de cada cambio de turno
+- Todo se actualiza en tiempo real
+
+¡Disfruta jugando Batalla Naval! ⚓🎮
+
+════════════════════════════════════════════════════════════════

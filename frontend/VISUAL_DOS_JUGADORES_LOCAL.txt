@@ -1,0 +1,310 @@
+╔════════════════════════════════════════════════════════════════╗
+║      MODO DOS JUGADORES LOCAL - VISUAL BATALLA NAVAL           ║
+╚════════════════════════════════════════════════════════════════╝
+
+🎮 FLUJO DE JUEGO
+════════════════════════════════════════════════════════════════
+
+Menú Principal
+  ↓
+┌─────────────────────────────────────────────────────────────┐
+│  ⚓ Batalla Naval                                            │
+│                                                             │
+│  ┌──────────────────────┐  ┌──────────────────────┐       │
+│  │  🎮 Jugar            │  │  ⚙️ Administrador    │       │
+│  └──────────────────────┘  └──────────────────────┘       │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+  ↓
+Crear Dos Jugadores
+  ↓
+┌─────────────────────────────────────────────────────────────┐
+│  ⚓ Batalla Naval                                            │
+│  Ingresa los nombres de los dos jugadores                   │
+│                                                             │
+│  Jugador 1: [Juan          ]                                │
+│  Jugador 2: [María         ]                                │
+│                                                             │
+│  ┌──────────────────┐  ┌──────────────────┐               │
+│  │ Volver           │  │ Iniciar Partida  │               │
+│  └──────────────────┘  └──────────────────┘               │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+  ↓
+Inicio de Partida
+  ↓
+Jugador 1 (Juan) Juega
+  ↓
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│  ⚓ Batalla Naval                          [Salir]          │
+│  Tu Nombre: Juan  │  Estado: en_progreso  │ Turno: Juan    │
+│  Disparos: 5/100                                            │
+│                                                             │
+│  Tu Flota              │  Flota del Oponente               │
+│  ─────────────────────┼──────────────────────              │
+│  Barcos Totales: 5    │  Barcos Totales: 5                │
+│  Barcos Hundidos: 0   │  Barcos Hundidos: 0               │
+│  [░░░░░░░░░░░░░░░░░░] │  [░░░░░░░░░░░░░░░░░░]             │
+│                                                             │
+│  Tu Flota: Juan                                             │
+│  ┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐                                    │
+│  │ │ │🟢│🟢│🟢│ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │🟢│🟢│ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  └─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘                                    │
+│                                                             │
+│  Tablero del Oponente                                       │
+│  ┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  └─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘                                    │
+│                                                             │
+│              [Actualizar Estado]                            │
+│                                                             │
+│                                                             │
+│                            ┌─────────────────────────┐    │
+│                            │ 🔄 Cambiar Jugador      │    │
+│                            └─────────────────────────┘    │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+  ↓
+Juan hace un disparo
+  ↓
+Modal: "¡Es Tu Turno! María"
+  ↓
+Juan hace clic en "Cambiar Jugador"
+  ↓
+PANTALLA DE TRANSICIÓN (1.5 segundos)
+  ↓
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                                                             │
+│                    ┌─────────────────────────┐             │
+│                    │          🎮             │             │
+│                    │        María            │             │
+│                    │                         │             │
+│                    │   Tu turno de jugar    │             │
+│                    │                         │             │
+│                    │  Cambiando de jugador...│             │
+│                    └─────────────────────────┘             │
+│                                                             │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+  ↓
+Jugador 2 (María) Juega
+  ↓
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│  ⚓ Batalla Naval                          [Salir]          │
+│  Tu Nombre: María │  Estado: en_progreso  │ Turno: María   │
+│  Disparos: 0/100                                            │
+│                                                             │
+│  Tu Flota              │  Flota del Oponente               │
+│  ─────────────────────┼──────────────────────              │
+│  Barcos Totales: 5    │  Barcos Totales: 5                │
+│  Barcos Hundidos: 0   │  Barcos Hundidos: 0               │
+│  [░░░░░░░░░░░░░░░░░░] │  [░░░░░░░░░░░░░░░░░░]             │
+│                                                             │
+│  Tu Flota: María                                            │
+│  ┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │🟢│🟢│🟢│🟢│🟢│ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  └─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘                                    │
+│                                                             │
+│  Tablero del Oponente                                       │
+│  ┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │✕│ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  └─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘                                    │
+│                                                             │
+│              [Actualizar Estado]                            │
+│                                                             │
+│                                                             │
+│                            ┌─────────────────────────┐    │
+│                            │ 🔄 Cambiar Jugador      │    │
+│                            └─────────────────────────┘    │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+  ↓
+María hace un disparo
+  ↓
+Modal: "¡Es Tu Turno! Juan"
+  ↓
+... ciclo continúa ...
+
+════════════════════════════════════════════════════════════════
+
+🔄 BOTÓN DE CAMBIO DE JUGADOR
+════════════════════════════════════════════════════════════════
+
+Ubicación: Esquina inferior derecha (Fixed)
+
+Apariencia:
+┌─────────────────────────┐
+│ 🔄 Cambiar Jugador      │
+└─────────────────────────┘
+
+Color: Púrpura (#9333ea)
+Hover: Púrpura oscuro (#7e22ce)
+Sombra: Sombra suave
+Escala: Aumenta al pasar el mouse
+
+Acciones:
+1. Haz clic en el botón
+2. Aparece pantalla de transición
+3. Se cambia el jugador
+4. Desaparece la pantalla de transición
+5. Nuevo jugador ve su tablero
+
+════════════════════════════════════════════════════════════════
+
+📊 PANTALLA DE TRANSICIÓN
+════════════════════════════════════════════════════════════════
+
+Duración: 1.5 segundos
+├─ 1 segundo: Mostrar pantalla
+└─ 0.5 segundos: Transición suave
+
+Contenido:
+├─ Emoji: 🎮
+├─ Nombre del jugador
+├─ Mensaje: "Tu turno de jugar"
+└─ Animación: Rebote
+
+Fondo: Gradiente azul
+Modal: Blanco con sombra
+Animación: Suave y atractiva
+
+════════════════════════════════════════════════════════════════
+
+✨ CARACTERÍSTICAS
+════════════════════════════════════════════════════════════════
+
+✓ Cambio automático entre jugadores
+✓ Pantalla de transición clara
+✓ Botón fácil de usar
+✓ Cada jugador ve su propio tablero
+✓ Privacidad: No se ven las naves del otro
+✓ Tablero propio con naves visibles
+✓ Modal de cambio de turno
+✓ Actualización en tiempo real
+✓ Interfaz intuitiva
+✓ Completamente responsivo
+
+════════════════════════════════════════════════════════════════
+
+🎮 CÓMO JUGAR
+════════════════════════════════════════════════════════════════
+
+1. Inicia una partida con dos jugadores
+2. Verás el tablero del Jugador 1
+3. Haz un disparo
+4. Espera el modal de cambio de turno
+5. Haz clic en "Cambiar Jugador"
+6. Verás la pantalla de transición
+7. Verás el tablero del Jugador 2
+8. Haz un disparo
+9. Repite desde el paso 4
+
+════════════════════════════════════════════════════════════════
+
+✅ VERIFICACIÓN
+════════════════════════════════════════════════════════════════
+
+☐ Botón "Cambiar Jugador" es visible
+☐ Botón es clickeable
+☐ Pantalla de transición aparece
+☐ Pantalla de transición desaparece después de 1.5s
+☐ Jugador cambia correctamente
+☐ Nuevo jugador ve su tablero
+☐ Naves del nuevo jugador son visibles
+☐ Tablero del oponente muestra disparos anteriores
+
+════════════════════════════════════════════════════════════════
+
+🎉 CONCLUSIÓN
+════════════════════════════════════════════════════════════════
+
+Ahora dos jugadores pueden jugar en el mismo computador de forma
+segura, con privacidad y una interfaz clara que facilita el cambio
+entre jugadores.
+
+¡Disfruta jugando Batalla Naval! ⚓🎮
+
+════════════════════════════════════════════════════════════════

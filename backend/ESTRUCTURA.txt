@@ -1,0 +1,177 @@
+╔════════════════════════════════════════════════════════════════╗
+║         ESTRUCTURA DEL PROYECTO - BATALLA NAVAL                ║
+╚════════════════════════════════════════════════════════════════╝
+
+Batalla_naval/
+│
+├── main.py                          ← Punto de entrada FastAPI
+├── requirements.txt                 ← Dependencias
+├── README.md                        ← Descripción general
+├── INSTRUCCIONES.md                 ← Guía de uso
+├── PROGRESO.md                      ← Detalles técnicos
+├── RESUMEN_EJECUTIVO.md             ← Resumen ejecutivo
+├── INICIO_RAPIDO.txt                ← Guía rápida
+├── ESTRUCTURA.txt                   ← Este archivo
+├── demo.py                          ← Demostración automática
+│
+├── app/                             ← Aplicación principal
+│   ├── __init__.py
+│   │
+│   ├── models/                      ← Modelos de datos (MVC)
+│   │   ├── __init__.py
+│   │   ├── nodo_abb.py              ← Nodo del ABB
+│   │   ├── nodo_enario.py           ← Nodo del Árbol N-ario
+│   │   ├── tipo_barco.py            ← Definición de tipo de barco
+│   │   ├── barco_posicionado.py     ← Barco en el tablero
+│   │   ├── jugador.py               ← Información del jugador
+│   │   └── juego.py                 ← Estado de la partida
+│   │
+│   ├── trees/                       ← Implementación de árboles
+│   │   ├── __init__.py
+│   │   ├── arbol_binario.py         ← ABB (búsqueda O(log n))
+│   │   └── arbol_enario.py          ← Árbol N-ario para barcos
+│   │
+│   ├── services/                    ← Lógica de negocio
+│   │   ├── __init__.py
+│   │   ├── admin_service.py         ← Gestión de configuración
+│   │   ├── juego_service.py         ← Lógica principal del juego
+│   │   └── disparos_service.py      ← Lógica de disparos
+│   │
+│   └── routes/                      ← Endpoints API
+│       ├── __init__.py
+│       ├── admin.py                 ← Rutas de administrador
+│       ├── jugador.py               ← Rutas de jugador
+│       └── juego.py                 ← Rutas de juego
+│
+├── gui/                             ← Interfaz gráfica PyQt6
+│   ├── __init__.py
+│   └── main_window.py               ← Ventana principal
+│
+└── tests/                           ← Pruebas
+    ├── __init__.py
+    └── test_api.py                  ← Suite de pruebas (6/6 ✓)
+
+════════════════════════════════════════════════════════════════
+
+COMPONENTES PRINCIPALES:
+
+1. MODELOS (app/models/)
+   ├─ NodoABB: Coordenada del tablero
+   ├─ NodoEnario: Parte de un barco
+   ├─ TipoBarco: Definición de barco
+   ├─ BarcoPosicionado: Barco en juego
+   ├─ Jugador: Información del jugador
+   └─ Juego: Estado de la partida
+
+2. ÁRBOLES (app/trees/)
+   ├─ ArbolBinario: ABB para coordenadas
+   │  └─ Búsqueda O(log n)
+   │  └─ Inserción O(log n)
+   │  └─ Balanceo con IDs aleatorios
+   └─ ArbolEnario: N-ario para barcos
+      └─ Raíz = barco
+      └─ Hijos = partes del barco
+
+3. SERVICIOS (app/services/)
+   ├─ AdminService: Configuración
+   ├─ JuegoService: Lógica del juego
+   └─ DisparosService: Lógica de disparos
+
+4. RUTAS API (app/routes/)
+   ├─ admin.py: 2 endpoints
+   ├─ jugador.py: 2 endpoints
+   └─ juego.py: 6 endpoints
+   Total: 10 endpoints
+
+5. INTERFAZ (gui/)
+   └─ main_window.py: PyQt6
+
+6. PRUEBAS (tests/)
+   └─ test_api.py: 6 pruebas (100% ✓)
+
+════════════════════════════════════════════════════════════════
+
+FLUJO DE DATOS:
+
+Usuario
+  ↓
+GUI (PyQt6)
+  ↓
+API REST (FastAPI)
+  ↓
+Servicios
+  ├─ AdminService
+  ├─ JuegoService
+  └─ DisparosService
+  ↓
+Modelos + Árboles
+  ├─ ABB (coordenadas)
+  └─ N-ario (barcos)
+  ↓
+Respuesta JSON
+  ↓
+GUI (actualización)
+
+════════════════════════════════════════════════════════════════
+
+ENDPOINTS API:
+
+ADMINISTRADOR:
+  POST   /admin/config              Actualizar configuración
+  GET    /admin/config              Obtener configuración
+
+JUGADOR:
+  POST   /jugador/crear             Crear nuevo jugador
+  GET    /jugador/{id}              Obtener información
+
+JUEGO:
+  POST   /juego/iniciar             Iniciar partida
+  GET    /juego/{id}/estado         Obtener estado
+  GET    /juego/{id}/tablero/{jId}  Ver tablero revelado
+  GET    /juego/{id}/tablero-disponible/{jId}  Coordenadas
+  POST   /juego/{id}/disparar       Realizar disparo
+
+════════════════════════════════════════════════════════════════
+
+ARCHIVOS IMPORTANTES:
+
+main.py
+  - Inicializa FastAPI
+  - Registra servicios
+  - Configura CORS
+  - Define rutas
+
+app/services/juego_service.py
+  - Generación de tableros ABB
+  - Distribución de barcos
+  - Gestión de partidas
+
+app/services/disparos_service.py
+  - Validación de disparos
+  - Búsqueda en ABB
+  - Detección de barcos hundidos
+
+app/trees/arbol_binario.py
+  - Inserción O(log n)
+  - Búsqueda O(log n)
+  - Recorrido inorden
+
+app/trees/arbol_enario.py
+  - Estructura de barcos
+  - Verificación recursiva
+
+════════════════════════════════════════════════════════════════
+
+ESTADÍSTICAS:
+
+Archivos Python:        16
+Líneas de código:       ~1,500
+Modelos:                6
+Servicios:              3
+Endpoints:              10
+Pruebas:                6 (100% ✓)
+Documentación:          5 archivos
+
+════════════════════════════════════════════════════════════════
+
+ESTADO: ✅ COMPLETADO Y FUNCIONAL

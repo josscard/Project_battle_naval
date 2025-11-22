@@ -1,0 +1,286 @@
+╔════════════════════════════════════════════════════════════════╗
+║         CAMBIO AUTOMÁTICO DE JUGADOR - VISUAL                  ║
+╚════════════════════════════════════════════════════════════════╝
+
+🎮 FLUJO DE JUEGO AUTOMÁTICO
+════════════════════════════════════════════════════════════════
+
+Jugador 1 (Juan) Juega
+  ↓
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│  ⚓ Batalla Naval                          [Salir]          │
+│  Tu Nombre: Juan  │  Estado: en_progreso  │ Turno: Juan    │
+│  Disparos: 5/100                                            │
+│                                                             │
+│  Tu Flota: Juan                                             │
+│  ┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐                                    │
+│  │ │ │🟢│🟢│🟢│ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │🟢│🟢│ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  └─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘                                    │
+│                                                             │
+│  Tablero del Oponente                                       │
+│  ┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  └─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘                                    │
+│                                                             │
+│              [Actualizar Estado]                            │
+│                                                             │
+│  (Sin botón de cambio de jugador)                           │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+  ↓
+Juan hace clic en una casilla (dispara)
+  ↓
+Backend registra el disparo
+  ↓
+Backend cambia turno a María
+  ↓
+Frontend detecta cambio (cada 1 segundo)
+  ↓
+PANTALLA DE TRANSICIÓN AUTOMÁTICA (2.5 segundos)
+  ↓
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                                                             │
+│                    ┌─────────────────────────┐             │
+│                    │          🎮             │             │
+│                    │        María            │             │
+│                    │                         │             │
+│                    │   Tu turno de jugar    │             │
+│                    │                         │             │
+│                    │  Cambiando             │             │
+│                    │  automáticamente...    │             │
+│                    └─────────────────────────┘             │
+│                                                             │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+  ↓
+Cambio automático a Jugador 2
+  ↓
+Jugador 2 (María) Juega
+  ↓
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│  ⚓ Batalla Naval                          [Salir]          │
+│  Tu Nombre: María │  Estado: en_progreso  │ Turno: María   │
+│  Disparos: 0/100                                            │
+│                                                             │
+│  Tu Flota: María                                            │
+│  ┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │🟢│🟢│🟢│🟢│🟢│ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  └─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘                                    │
+│                                                             │
+│  Tablero del Oponente                                       │
+│  ┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │✕│ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  └─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘                                    │
+│                                                             │
+│              [Actualizar Estado]                            │
+│                                                             │
+│  (Sin botón de cambio de jugador)                           │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+  ↓
+María hace clic en una casilla (dispara)
+  ↓
+... ciclo continúa automáticamente ...
+
+════════════════════════════════════════════════════════════════
+
+⏱️ CRONOGRAMA DE CAMBIO AUTOMÁTICO
+════════════════════════════════════════════════════════════════
+
+Segundo 0.0:
+  └─ Jugador 1 hace clic en una casilla
+
+Segundo 0.5:
+  └─ Disparo se envía al backend
+
+Segundo 1.0:
+  └─ Frontend verifica estado (intervalo de 1 segundo)
+  └─ Detecta que el turno cambió
+
+Segundo 1.0 - 3.0:
+  └─ Pantalla de transición visible (2 segundos)
+  └─ Muestra nombre del Jugador 2
+  └─ Animación de rebote
+
+Segundo 2.5:
+  └─ Se cambia el jugador activo
+
+Segundo 3.0:
+  └─ Pantalla de transición desaparece (0.5 segundos)
+
+Segundo 3.5:
+  └─ Jugador 2 ve su tablero
+  └─ Puede hacer su disparo
+
+════════════════════════════════════════════════════════════════
+
+✨ CARACTERÍSTICAS
+════════════════════════════════════════════════════════════════
+
+✓ Cambio completamente automático
+✓ Sin necesidad de botones
+✓ Pantalla de transición clara
+✓ Monitoreo cada 1 segundo
+✓ Detección rápida de cambios
+✓ Transición suave (2.5 segundos)
+✓ Interfaz limpia y simple
+✓ Experiencia fluida
+
+════════════════════════════════════════════════════════════════
+
+🎮 COMPARACIÓN: ANTES vs DESPUÉS
+════════════════════════════════════════════════════════════════
+
+ANTES (Con botón):
+  1. Jugador 1 dispara
+  2. Aparece modal de cambio de turno
+  3. Jugador 1 busca el botón "Cambiar Jugador"
+  4. Jugador 1 hace clic en el botón
+  5. Aparece pantalla de transición
+  6. Jugador 2 ve su tablero
+  └─ Total: 6 pasos, requiere acción del usuario
+
+DESPUÉS (Automático):
+  1. Jugador 1 dispara
+  2. Aparece pantalla de transición automáticamente
+  3. Jugador 2 ve su tablero automáticamente
+  └─ Total: 3 pasos, sin acción del usuario
+
+════════════════════════════════════════════════════════════════
+
+🔄 MONITOREO AUTOMÁTICO
+════════════════════════════════════════════════════════════════
+
+Intervalo: 1 segundo
+
+Cada segundo:
+  1. Se obtiene el estado del juego
+  2. Se compara el turno anterior con el actual
+  3. Si cambió:
+     ├─ Se inicia la transición
+     ├─ Se muestra la pantalla
+     ├─ Se cambia el jugador
+     └─ Se oculta la pantalla
+  4. Se actualiza el turno anterior
+
+════════════════════════════════════════════════════════════════
+
+📊 VENTAJAS DEL CAMBIO AUTOMÁTICO
+════════════════════════════════════════════════════════════════
+
+✓ Experiencia más fluida
+✓ Sin interrupciones innecesarias
+✓ Interfaz más limpia
+✓ Menos clics del usuario
+✓ Más natural y automático
+✓ Mejor experiencia de juego
+✓ Menos confusión
+✓ Más intuitivo
+
+════════════════════════════════════════════════════════════════
+
+✅ VERIFICACIÓN
+════════════════════════════════════════════════════════════════
+
+☐ No hay botón "Cambiar Jugador"
+☐ Pantalla de transición aparece automáticamente
+☐ Cambio de jugador es automático
+☐ Intervalo de monitoreo es de 1 segundo
+☐ Transición dura 2.5 segundos
+☐ Jugador 2 ve su tablero automáticamente
+☐ Sin errores en la consola
+☐ Experiencia es fluida
+
+════════════════════════════════════════════════════════════════
+
+🎉 CONCLUSIÓN
+════════════════════════════════════════════════════════════════
+
+El cambio automático de jugador proporciona una experiencia más
+natural y fluida, eliminando la necesidad de botones y permitiendo
+que los jugadores se enfoquen completamente en el juego.
+
+¡Disfruta jugando Batalla Naval! ⚓🎮
+
+════════════════════════════════════════════════════════════════

@@ -1,0 +1,98 @@
+╔════════════════════════════════════════════════════════════════╗
+║           BATALLA NAVAL - GUÍA DE INICIO RÁPIDO                ║
+╚════════════════════════════════════════════════════════════════╝
+
+REQUISITOS:
+- Python 3.8+
+- pip
+
+INSTALACIÓN (una sola vez):
+────────────────────────────
+1. Abre una terminal en la carpeta del proyecto
+2. Ejecuta: pip install -r requirements.txt
+
+EJECUCIÓN:
+──────────
+
+OPCIÓN 1: Interfaz Gráfica Completa
+────────────────────────────────────
+Terminal 1:
+  uvicorn main:app --reload
+
+Terminal 2:
+  python gui/main_window.py
+
+OPCIÓN 2: Demostración Automática
+──────────────────────────────────
+Terminal 1:
+  uvicorn main:app --reload
+
+Terminal 2:
+  python demo.py
+
+OPCIÓN 3: Pruebas de API
+────────────────────────
+Terminal 1:
+  uvicorn main:app --reload
+
+Terminal 2:
+  python tests/test_api.py
+
+ACCESO A LA API:
+────────────────
+- Documentación: http://localhost:8000/docs
+- API: http://localhost:8000
+
+ESTRUCTURA DEL PROYECTO:
+────────────────────────
+app/
+  ├── models/           # Modelos de datos
+  ├── trees/            # Árboles (ABB, N-ario)
+  ├── services/         # Lógica de negocio
+  └── routes/           # Endpoints API
+gui/
+  └── main_window.py    # Interfaz gráfica
+tests/
+  └── test_api.py       # Pruebas
+main.py                 # Servidor FastAPI
+demo.py                 # Demostración
+requirements.txt        # Dependencias
+
+DOCUMENTACIÓN:
+──────────────
+- README.md: Descripción general
+- INSTRUCCIONES.md: Guía de uso detallada
+- PROGRESO.md: Detalles técnicos
+- RESUMEN_EJECUTIVO.md: Resumen del proyecto
+
+CARACTERÍSTICAS:
+────────────────
+✓ Árbol Binario de Búsqueda (ABB)
+✓ Árbol N-ario para barcos
+✓ API REST con FastAPI
+✓ Interfaz gráfica con PyQt6
+✓ Gestión de turnos
+✓ Validación de configuración
+✓ Distribución aleatoria de barcos
+✓ Detección de barcos hundidos
+
+CONFIGURACIÓN POR DEFECTO:
+──────────────────────────
+- Tablero: 10×10
+- Flota:
+  • 2 Portaaviones (5 casillas)
+  • 2 Veleros (3 casillas)
+  • 1 Chalupa (2 casillas)
+
+SOLUCIÓN DE PROBLEMAS:
+──────────────────────
+❌ Puerto 8000 ocupado:
+   uvicorn main:app --port 8001
+
+❌ PyQt6 no instalado:
+   pip install pyqt6
+
+❌ No se conecta a la API:
+   Verifica que el servidor esté corriendo
+
+ESTADO: ✅ COMPLETADO Y FUNCIONAL

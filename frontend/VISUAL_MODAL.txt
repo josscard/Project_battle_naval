@@ -1,0 +1,237 @@
+╔════════════════════════════════════════════════════════════════╗
+║              MODAL DE CAMBIO DE TURNO - VISUAL                 ║
+╚════════════════════════════════════════════════════════════════╝
+
+📱 PANTALLA DURANTE EL JUEGO
+════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│  ⚓ Batalla Naval                          [Salir]          │
+│  Tu Nombre: Juan  │  Estado: en_progreso  │ Turno: Juan    │
+│  Disparos: 5/100                                            │
+│                                                             │
+│  Tu Flota              │  Flota del Oponente               │
+│  ─────────────────────┼──────────────────────              │
+│  Barcos Totales: 5    │  Barcos Totales: 5                │
+│  Barcos Hundidos: 2   │  Barcos Hundidos: 1               │
+│  [████████░░░░░░░░░░] │  [████░░░░░░░░░░░░]               │
+│                                                             │
+│  Tablero del Oponente                                       │
+│  ┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │✕│ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤                                    │
+│  │ │ │ │ │ │ │ │ │ │ │                                    │
+│  └─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘                                    │
+│                                                             │
+│              [Actualizar Estado]                            │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════
+
+🎯 MODAL: ES TU TURNO
+════════════════════════════════════════════════════════════════
+
+Cuando es tu turno, aparece este modal:
+
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                                                             │
+│                    ┌─────────────────────────┐             │
+│                    │                         │             │
+│                    │          🎯             │             │
+│                    │                         │             │
+│                    │   ¡Es Tu Turno!        │             │
+│                    │        María            │             │
+│                    │                         │             │
+│                    │  ¡Haz clic en una      │             │
+│                    │  casilla para disparar! │             │
+│                    │                         │             │
+│                    └─────────────────────────┘             │
+│                                                             │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+Características:
+  ✓ Fondo oscuro semi-transparente
+  ✓ Modal blanco con sombra
+  ✓ Emoji grande (🎯)
+  ✓ Título en verde
+  ✓ Nombre del jugador
+  ✓ Instrucciones claras
+  ✓ Animación de rebote
+
+════════════════════════════════════════════════════════════════
+
+⏳ MODAL: TURNO DEL OPONENTE
+════════════════════════════════════════════════════════════════
+
+Cuando es turno del oponente, aparece este modal:
+
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                                                             │
+│                    ┌─────────────────────────┐             │
+│                    │                         │             │
+│                    │          ⏳             │             │
+│                    │                         │             │
+│                    │  Turno del Oponente    │             │
+│                    │                         │             │
+│                    │  Espera tu turno...    │             │
+│                    │                         │             │
+│                    └─────────────────────────┘             │
+│                                                             │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+Características:
+  ✓ Fondo oscuro semi-transparente
+  ✓ Modal blanco con sombra
+  ✓ Emoji grande (⏳)
+  ✓ Título en azul
+  ✓ Mensaje de espera
+  ✓ Animación de rebote
+
+════════════════════════════════════════════════════════════════
+
+⏱️ DURACIÓN
+════════════════════════════════════════════════════════════════
+
+El modal aparece por 3 segundos:
+
+Tiempo 0s:    Modal aparece con animación
+Tiempo 1.5s:  Modal está completamente visible
+Tiempo 3s:    Modal desaparece automáticamente
+
+════════════════════════════════════════════════════════════════
+
+🎨 COLORES
+════════════════════════════════════════════════════════════════
+
+Tu Turno:
+  ├─ Emoji: 🎯 (Objetivo)
+  ├─ Título: Verde (#16a34a)
+  ├─ Fondo modal: Blanco
+  └─ Fondo exterior: Negro semi-transparente
+
+Turno del Oponente:
+  ├─ Emoji: ⏳ (Reloj de arena)
+  ├─ Título: Azul (#2563eb)
+  ├─ Fondo modal: Blanco
+  └─ Fondo exterior: Negro semi-transparente
+
+════════════════════════════════════════════════════════════════
+
+📊 FLUJO VISUAL
+════════════════════════════════════════════════════════════════
+
+Partida en curso:
+  ↓
+Jugador 1 dispara
+  ↓
+Modal: "¡Es Tu Turno! María" (3 segundos)
+  ↓
+Modal desaparece
+  ↓
+Jugador 2 puede disparar
+  ↓
+Jugador 2 dispara
+  ↓
+Modal: "¡Es Tu Turno! Juan" (3 segundos)
+  ↓
+Modal desaparece
+  ↓
+Jugador 1 puede disparar
+  ↓
+... ciclo continúa ...
+
+════════════════════════════════════════════════════════════════
+
+✨ ANIMACIÓN
+════════════════════════════════════════════════════════════════
+
+La animación de rebote (bounce):
+
+Segundo 0:   Modal aparece en el centro
+Segundo 0.5: Rebota hacia arriba
+Segundo 1:   Rebota hacia abajo
+Segundo 1.5: Rebota hacia arriba
+Segundo 2:   Rebota hacia abajo
+Segundo 2.5: Rebota hacia arriba
+Segundo 3:   Modal desaparece
+
+════════════════════════════════════════════════════════════════
+
+🎯 CASOS DE USO
+════════════════════════════════════════════════════════════════
+
+Caso 1: Inicio de partida
+  ├─ Jugador 1 comienza
+  ├─ Modal: "¡Es Tu Turno! Juan"
+  └─ Juan dispara
+
+Caso 2: Cambio de turno
+  ├─ Juan dispara
+  ├─ Modal: "¡Es Tu Turno! María"
+  └─ María dispara
+
+Caso 3: Ciclo continuo
+  ├─ María dispara
+  ├─ Modal: "¡Es Tu Turno! Juan"
+  ├─ Juan dispara
+  ├─ Modal: "¡Es Tu Turno! María"
+  └─ ... continúa ...
+
+════════════════════════════════════════════════════════════════
+
+✅ VERIFICACIÓN
+════════════════════════════════════════════════════════════════
+
+☐ Modal aparece después de cada disparo
+☐ Modal muestra el nombre correcto del jugador
+☐ Modal desaparece después de 3 segundos
+☐ Animación de rebote funciona
+☐ Colores son correctos
+☐ Texto es legible
+☐ Fondo semi-transparente funciona
+☐ Modal no interfiere con el juego
+
+════════════════════════════════════════════════════════════════
+
+🎉 CONCLUSIÓN
+════════════════════════════════════════════════════════════════
+
+El modal de cambio de turno proporciona una experiencia visual
+clara y atractiva que permite a los jugadores saber exactamente
+de quién es el turno en cada momento.
+
+════════════════════════════════════════════════════════════════
